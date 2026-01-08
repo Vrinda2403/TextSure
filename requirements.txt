@@ -1,0 +1,9 @@
+flask
+flask-cors
+pdfplumber
+pytesseract
+pillow
+python-docx
+beautifulsoup4
+scikit-learn
+gunicorn
